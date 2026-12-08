@@ -3,14 +3,21 @@
   
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&pause=1000&center=true&vCenter=true&width=435&lines=Hello!+I'm+Akranium.)](https://git.io/typing-svg)
 
-
 </div>
+
+---
 
 <div align="center">
 
 ### I'm someone who is interested in programming.
 
 </div>
+
+```java
+String name = "Mustafa Emre Ölmez"
+String university = "Yeditepe University"
+String location = "Istanbul, Turkey"
+```
 
 <div align="center">
 
